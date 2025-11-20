@@ -28,7 +28,6 @@ You can configure `osu-scrobbler` to run automatically when Windows starts.
 
 This method runs the scrobbler silently without a visible terminal window.
 
-
 1. Create a file named `launch_hidden.vbs` is in the same folder as `osu-scrobbler.exe` with this as the content:
 
 ```vbs
