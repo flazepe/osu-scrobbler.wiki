@@ -1,5 +1,7 @@
 # Linux
 
+You can configure `osu-scrobbler` to run automatically when your system starts by utilizing an init system.
+
 ### systemd Service Example
 
 ```ini
@@ -26,7 +28,19 @@ You can configure `osu-scrobbler` to run automatically when Windows starts.
 
 This method runs the scrobbler silently without a visible terminal window.
 
-1. Ensure `launch_hidden.vbs` is in the same folder as `osu-scrobbler.exe`.
+
+1. Create a file named `launch_hidden.vbs` is in the same folder as `osu-scrobbler.exe` with this as the content:
+
+```vbs
+Set WshShell = CreateObject("WScript.Shell")
+Set FSO = CreateObject("Scripting.FileSystemObject")
+CurrentDir = FSO.GetParentFolderName(WScript.ScriptFullName)
+WshShell.CurrentDirectory = CurrentDir
+WshShell.Run Chr(34) & CurrentDir & "\osu-scrobbler.exe" & Chr(34), 0
+Set WshShell = Nothing
+Set FSO = Nothing
+```
+
 2. Right-click `launch_hidden.vbs` and select **Create shortcut**.
 3. Press `Win + R` on your keyboard, type `shell:startup`, and press Enter.
 4. Move the newly created shortcut into the Startup folder that opens.
