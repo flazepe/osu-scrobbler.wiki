@@ -1,5 +1,3 @@
-# Configuration
-
 An example configuration file can be viewed [here](https://github.com/flazepe/osu-scrobbler/blob/master/config.example.toml).
 
 ### `[scrobbler]`
