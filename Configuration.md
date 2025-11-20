@@ -2,7 +2,7 @@ An example configuration file can be viewed [here](https://github.com/flazepe/os
 
 ### `[scrobbler]`
 
-The scrobbler configuration
+The scrobbler configuration (required)
 
 -   `user_id` (required)
 
@@ -122,9 +122,9 @@ The Last.fm configuration
 
     -   Your Last.fm API secret
 
-### `[listenbrainz]` (required, but optional if you're already using at least one other scrobbler)
+### `[listenbrainz]`
 
-The ListenBrainz configuration
+The ListenBrainz configuration (required, but optional if you're already using at least one other scrobbler)
 
 -   `user_token` (required)
 
