@@ -46,7 +46,7 @@ Artists to redirect to when scrobbling
 
 -   `regex_matches`
 
-    -   A list of tuples that contain a regex pattern and replacer string to replace artists with before scrobbling (case-sensitive)
+    -   A list of tuples that contain a regex pattern and replacer string to replace artists with before scrobbling (case-insensitive)
     -   The regex should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
     -   Put more ambiguous patterns last, since the program only finds the first match to replace
     -   Example: `[["(.+) feat\\. ななひら", "Nanahira"], ["(.+) feat\\. .+", "$1"]]`
@@ -62,10 +62,10 @@ Titles to redirect to when scrobbling
 
 -   `regex_matches`
 
-    -   A list of tuples that contain a regex pattern and replacer string to replace titles with before scrobbling (case-sensitive)
+    -   A list of tuples that contain a regex pattern and replacer string to replace titles with before scrobbling (case-insensitive)
     -   The regex should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
     -   Put more ambiguous patterns last, since the program only finds the first match to replace
-    -   Example: `[["(.+) (?i:\\(TV Size\\))", "$1"], ["(.+) (?i:\\(.+ Remix\\))", "$1"]]`
+    -   Example: `[["(.+) \\(TV Size\\)", "$1"], ["(.+) \\(.+ Remix\\)", "$1"]]`
 
 ## `[scrobbler.blacklist.artists]`
 
