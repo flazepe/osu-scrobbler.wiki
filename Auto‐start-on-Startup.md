@@ -1,4 +1,6 @@
-### Linux - systemd Service Example
+# Linux
+
+### systemd Service Example
 
 ```ini
 [Unit]
