@@ -1,6 +1,6 @@
 An example configuration file can be viewed [here](https://github.com/flazepe/osu-scrobbler/blob/master/config.example.toml).
 
-### `[scrobbler]`
+## `[scrobbler]`
 
 The scrobbler configuration (required)
 
@@ -54,7 +54,7 @@ The scrobbler configuration (required)
     -   Put more ambiguous patterns last, since the program only finds the first match to replace
     -   Example: `[["(.+) (?i:\\(TV Size\\))", "$1"], ["(.+) (?i:\\(.+ Remix\\))", "$1"]]`
 
-### `[scrobbler.blacklist.artists]`
+## `[scrobbler.blacklist.artists]`
 
 Artists to blacklist from scrobbling
 
@@ -70,7 +70,7 @@ Artists to blacklist from scrobbling
 
     -   A list of regex pattern strings to blacklist (case-sensitive)
 
-### `[scrobbler.blacklist.titles]`
+## `[scrobbler.blacklist.titles]`
 
 Titles to blacklist from scrobbling
 
@@ -86,7 +86,7 @@ Titles to blacklist from scrobbling
 
     -   A list of regex pattern strings to blacklist (case-sensitive)
 
-### `[scrobbler.blacklist.difficulties]`
+## `[scrobbler.blacklist.difficulties]`
 
 Difficulties to blacklist from scrobbling
 
@@ -102,7 +102,7 @@ Difficulties to blacklist from scrobbling
 
     -   A list of regex pattern strings to blacklist (case-sensitive)
 
-### `[last_fm]`
+## `[last_fm]`
 
 The Last.fm configuration (required, but optional if you're already using at least one other scrobbler)
 
@@ -122,7 +122,7 @@ The Last.fm configuration (required, but optional if you're already using at lea
 
     -   Your Last.fm API secret
 
-### `[listenbrainz]`
+## `[listenbrainz]`
 
 The ListenBrainz configuration (required, but optional if you're already using at least one other scrobbler)
 
