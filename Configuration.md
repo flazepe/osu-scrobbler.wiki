@@ -102,9 +102,9 @@ Difficulties to blacklist from scrobbling
 
     -   A list of regex pattern strings to blacklist (case-sensitive)
 
-### `[last_fm]` (required, but optional if you're already using at least one other scrobbler)
+### `[last_fm]`
 
-The Last.fm configuration
+The Last.fm configuration (required, but optional if you're already using at least one other scrobbler)
 
 -   `username` (required)
 
