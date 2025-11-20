@@ -35,19 +35,32 @@ The scrobbler configuration (required)
     -   Whether to log scrobbles to a file
     -   Default: `false`
 
--   `artist_redirects`
+## `[scrobbler.redirects.artists]`
 
-    -   A list of tuples that contain the old and new artist name to replace with before scrobbling (case-insensitive)
+Artists to redirect to when scrobbling
+
+-   `equal_matches`
+
+    -   A list of tuples that contain the old and new artist names to replace with before scrobbling (case-insensitive)
     -   Example: `[["96猫", "Kuroneko"], ["ツユ", "TUYU"]]`
 
--   `artist_regex_redirects`
+-   `regex_matches`
 
     -   A list of tuples that contain a regex pattern and replacer string to replace artists with before scrobbling (case-sensitive)
     -   The regex should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
     -   Put more ambiguous patterns last, since the program only finds the first match to replace
     -   Example: `[["(.+) feat\\. ななひら", "Nanahira"], ["(.+) feat\\. .+", "$1"]]`
 
--   `title_regex_redirects`
+## `[scrobbler.redirects.titles]`
+
+Titles to redirect to when scrobbling
+
+-   `equal_matches`
+
+    -   A list of tuples that contain the old and new titles to replace with before scrobbling (case-insensitive)
+    -   Example: `[["会心の一撃", "Kaishin no Ichigeki"], ["デモーニッシュ", "Dämonisch"]]`
+
+-   `regex_matches`
 
     -   A list of tuples that contain a regex pattern and replacer string to replace titles with before scrobbling (case-sensitive)
     -   The regex should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
@@ -58,49 +71,37 @@ The scrobbler configuration (required)
 
 Artists to blacklist from scrobbling
 
--   `equals`
+-   `equal_matches`
 
     -   A list of artists to blacklist (case-insensitive)
 
--   `contains_words`
+-   `regex_matches`
 
-    -   A list of words inside an artist to blacklist (case-insensitive)
-
--   `matches_regex`
-
-    -   A list of regex pattern strings to blacklist (case-sensitive)
+    -   A list of regex pattern strings to blacklist (case-insensitive)
 
 ## `[scrobbler.blacklist.titles]`
 
 Titles to blacklist from scrobbling
 
--   `equals`
+-   `equal_matches`
 
     -   A list of titles to blacklist (case-insensitive)
 
--   `contains_words`
+-   `regex_matches`
 
-    -   A list of words inside a title to blacklist (case-insensitive)
-
--   `matches_regex`
-
-    -   A list of regex pattern strings to blacklist (case-sensitive)
+    -   A list of regex pattern strings to blacklist (case-insensitive)
 
 ## `[scrobbler.blacklist.difficulties]`
 
 Difficulties to blacklist from scrobbling
 
--   `equals`
+-   `equal_matches`
 
-    -   A list difficulties to blacklist (case-insensitive)
+    -   A list of difficulties to blacklist (case-insensitive)
 
--   `contains_words`
+-   `regex_matches`
 
-    -   A list of words inside a difficulty to blacklist (case-insensitive)
-
--   `matches_regex`
-
-    -   A list of regex pattern strings to blacklist (case-sensitive)
+    -   A list of regex pattern strings to blacklist (case-insensitive)
 
 ## `[last_fm]`
 
