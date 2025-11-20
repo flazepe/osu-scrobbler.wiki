@@ -1,4 +1,4 @@
-# Linux
+## Linux
 
 You can configure `osu-scrobbler` to run automatically when your system starts by utilizing an init system.
 
@@ -20,7 +20,7 @@ Environment=OSU_SCROBBLER_CONFIG_PATH=/path/to/osu-scrobbler/config.toml
 WantedBy=multi-user.target
 ```
 
-# Windows
+## Windows
 
 You can configure `osu-scrobbler` to run automatically when Windows starts.
 
