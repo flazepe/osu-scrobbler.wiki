@@ -1,6 +1,6 @@
 ## Linux
 
-You can configure `osu-scrobbler` to run automatically when your system starts by utilizing an init system.
+You can configure the program to run automatically when your system starts by utilizing an init system.
 
 ### systemd Service Example
 
@@ -22,13 +22,13 @@ WantedBy=multi-user.target
 
 ## Windows
 
-You can configure `osu-scrobbler` to run automatically when Windows starts.
+You can configure the program to run automatically when Windows starts.
 
 ### Option 1: Run in Background (Hidden)
 
 This method runs the scrobbler silently without a visible terminal window.
 
-1. Create a file named `launch_hidden.vbs` is in the same folder as `osu-scrobbler.exe` with this as the content:
+1. Create a file named `launch_hidden.vbs` in the same folder as `osu-scrobbler.exe` with this as the content:
 
 ```vbs
 Set WshShell = CreateObject("WScript.Shell")
