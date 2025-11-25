@@ -75,7 +75,7 @@ Titles to redirect to when scrobbling
 > [!NOTE]
 > The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
 
-> [!TIP]
+> [!NOTE]
 > Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text    
 
 > [!TIP]
