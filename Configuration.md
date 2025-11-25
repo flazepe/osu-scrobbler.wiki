@@ -48,9 +48,11 @@ Artists to redirect to when scrobbling
 
     -   A list of tuples that contain a regex pattern and replacer string to replace artists with before scrobbling (case-insensitive)
     -   The regex should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
-    -   Put more ambiguous patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text
     -   Specific captures can be made case-sensitive by using `(-i:expr)`, e.g., `["case-insensitive here (-i:case-sensitive here) back to case-insensitive", "replacer"]`
     -   Example: `[["(.+) feat\\. ななひら", "Nanahira"], ["(.+) feat\\. .+", "$1"]]`
+
+> [!TIP]
+> Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text    
 
 ## `[scrobbler.redirects.titles]`
 
@@ -65,9 +67,11 @@ Titles to redirect to when scrobbling
 
     -   A list of tuples that contain a regex pattern and replacer string to replace titles with before scrobbling (case-insensitive)
     -   The regex should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
-    -   Put more ambiguous patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text
     -   Specific captures can be made case-sensitive by using `(-i:expr)`, e.g., `["case-insensitive here (-i:case-sensitive here) back to case-insensitive", "replacer"]`
     -   Example: `[["(.+) \\(TV Size\\)", "$1"], ["(.+) \\(.+ Remix\\)", "$1"]]`
+
+> [!TIP]
+> Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text    
 
 ## `[scrobbler.blacklist.artists]`
 
