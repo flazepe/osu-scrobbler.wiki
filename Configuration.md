@@ -50,13 +50,13 @@ Artists to redirect to when scrobbling
     -   Example: `[["(.+) feat\\. ななひら", "Nanahira"], ["(.+) feat\\. .+", "$1"]]`
 
 > [!NOTE]
-> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
+> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`.
 
 > [!NOTE]
-> Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text
+> Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text.
 
 > [!TIP]
-> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive", "replacer"]`
+> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive", "replacer"]`.
 
 ## `[scrobbler.redirects.titles]`
 
@@ -73,13 +73,13 @@ Titles to redirect to when scrobbling
     -   Example: `[["(.+) \\(TV Size\\)", "$1"], ["(.+) \\(.+ Remix\\)", "$1"]]`
 
 > [!NOTE]
-> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
+> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`.
 
 > [!NOTE]
-> Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text    
+> Put more ambiguous regex patterns last, since the program replaces the regex patterns from top to bottom, using the previously-replaced string as the text.
 
 > [!TIP]
-> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive", "replacer"]`
+> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive", "replacer"]`.
 
 ## `[scrobbler.blacklist.artists]`
 
@@ -94,7 +94,7 @@ Artists to blacklist from scrobbling
     -   A list of regex pattern strings to blacklist (case-insensitive)
 
 > [!TIP]
-> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`
+> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`.
 
 ## `[scrobbler.blacklist.titles]`
 
@@ -109,7 +109,7 @@ Titles to blacklist from scrobbling
     -   A list of regex pattern strings to blacklist (case-insensitive)
 
 > [!TIP]
-> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`
+> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`.
 
 ## `[scrobbler.blacklist.difficulties]`
 
@@ -124,7 +124,7 @@ Difficulties to blacklist from scrobbling
     -   A list of regex pattern strings to blacklist (case-insensitive)
 
 > [!TIP]
-> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`
+> Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`.
 
 ## `[last_fm]`
 
