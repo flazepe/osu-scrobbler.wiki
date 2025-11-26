@@ -93,9 +93,6 @@ Artists to blacklist from scrobbling
 
     -   A list of regex pattern strings to blacklist (case-insensitive)
 
-> [!NOTE]
-> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
-
 > [!TIP]
 > Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`
 
@@ -111,9 +108,6 @@ Titles to blacklist from scrobbling
 
     -   A list of regex pattern strings to blacklist (case-insensitive)
 
-> [!NOTE]
-> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
-
 > [!TIP]
 > Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`
 
@@ -128,9 +122,6 @@ Difficulties to blacklist from scrobbling
 -   `regex_matches`
 
     -   A list of regex pattern strings to blacklist (case-insensitive)
-
-> [!NOTE]
-> The regex patterns should account for the original metadata instead of the romanized metadata, unless `use_original_metadata` is set to `false`
 
 > [!TIP]
 > Specific regex captures can be made case-sensitive by using `(?-i:expr)`, e.g., `["case-insensitive here (?-i:case-sensitive here) back to case-insensitive"]`
