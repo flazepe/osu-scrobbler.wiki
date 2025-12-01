@@ -20,6 +20,11 @@ The scrobbler configuration (required)
     -   Whether to use original metadata instead of romanized metadata
     -   Default: `true`
 
+-   `fetch_album_names`
+
+    -   Whether to try to fetch album names from MusicBrainz
+    -   Default: `false`
+
 -   `min_beatmap_length_secs`
 
     -   The minimum beatmap length to scrobble (in seconds)
