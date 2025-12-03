@@ -22,7 +22,7 @@ The scrobbler configuration (required)
 
 -   `fetch_album_names`
 
-    -   Whether to try to fetch album names from MusicBrainz
+    -   Whether to try to fetch album names from MusicBrainz. Do note that the album name might be inaccurate
     -   Default: `false`
 
 -   `min_beatmap_length_secs`
